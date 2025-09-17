@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MY WEBSITE</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body>
+    <main>
+      <nav class="bg-white flex items-center px-10 p-1 shadow-md h-15">
+        <div class="logo flex gap-4 text-xl cursor-pointer">
+          <p>RAYMOND</p>
+          <img src="camera.svg" alt="camera" class="w-6" />
+        </div>
+        <ul class="ms-auto space-x-5 flex max-md:hidden">
+          <li><a href="" class="hover:text-gray-400">Home</a></li>
+          <li><a href="" class="hover:text-gray-400">About Us</a></li>
+          <li><a href="" class="hover:text-gray-400">Services</a></li>
+          <li><a href="" class="hover:text-gray-400">Projects</a></li>
+          <li><a href="" class="hover:text-gray-400">Blogs</a></li>
+          <li><a href="" class="hover:text-gray-400">Contacts</a></li>
+        </ul>
+        <!-- Hamburger -->
+        <button
+          class="md:hidden ms-auto cursor-pointer focus:outline-none text-3xl"
+          id="ham-btn"
+        >
+          ☰
+        </button>
+      </nav>
+
+      <!-- Menu to be toggled by the hamburger button -->
+      <div
+        class="menu fixed top-0 left-0 inset-0 bg-white transform -translate-x-full transition-transform duration-500 ease-in-out"
+        id="menu"
+      >
+      <button class="text-2xl absolute top-5 right-10 cursor-pointer" id="close-btn">&#10005</button>
+        <ul class="ms-auto space-y-8 block text-center mt-20 md:hidden">
+          <li><a href="" class="hover:text-gray-400">Home</a></li>
+          <li><a href="" class="hover:text-gray-400">About Us</a></li>
+          <li><a href="" class="hover:text-gray-400">Services</a></li>
+          <li><a href="" class="hover:text-gray-400">Projects</a></li>
+          <li><a href="" class="hover:text-gray-400">Blogs</a></li>
+          <li><a href="" class="hover:text-gray-400">Contacts</a></li>
+        </ul>
+
+        <!-- transform → enables transforms.
+-translate-x-full → moves the menu completely offscreen to the left.
+transition-transform duration-300 ease-in-out → animates the slide smoothly when toggled. -->
+      </div>
+
+      <section class="mt-30 px-12 grid sm:grid-cols-1 md:grid-cols-2">
+        <div class="typo">
+          <p class="text-4xl">
+            Making your business ideas
+            <span class="font-bold">Come <br />True</span>
+          </p>
+          <p class="">
+            Research your market, identify your audience, and ensure there’s
+            real demand for your product or service.
+          </p>
+          <button
+            class="bg-black text-white rounded-md p-2 mt-5 cursor-pointer hover:opacity-[0.8] md:text-md sm:text-sm"
+          >
+            Get Started
+          </button>
+        </div>
+
+        <img src="girl behind laptop.jpg" alt="girl" class="w-full" />
+      </section>
+
+      <!-- section 2 -->
+
+      <!-- Cards -->
+ <section class="mt-20 pb-10">
+    <div class="container mx-auto mt-15 grid sm:grid-cols-1 md:grid-cols-3 gap-5 justify-center place-items-center">
+
+    <div class="card w-full max-w-sm bg-white h-auto  text-center rounded-lg place-items-center p-5 shadow-2xl cursor-pointer">
+        <img src="bulb-svgrepo-com.svg" alt="" width="50px">
+        <p class="heading font-bold">Brainstorming</p>
+        <p class="text">
+            Brainstorming is a creative technique to generate ideas quickly and freely. Gather a group, set a clear goal.
+        </p>
+    </div>
+
+    <div class="card w-full max-w-sm bg-white h-auto  text-center rounded-lg place-items-center p-5 shadow-2xl cursor-pointer">
+        <img src="dollar-svgrepo-com.svg" alt="" width="50px">
+        <p class="heading font-bold">Finance</p>
+        <p class="text">
+            Finance is the study and management of money, investments, and other financial instruments. It involves understanding financial markets..
+        </p>
+    </div>
+
+    <div class="card w-full max-w-sm bg-white h-auto   text-center rounded-lg place-items-center p-5 shadow-2xl cursor-pointer ">
+        <img src="graph-svgrepo-com.svg" alt="" width="50px">
+        <p class="heading font-bold">Analytics</p>
+        <p class="text">
+           Analytics is the discovery, interpretation, and communication of meaningful patterns in data. It involves using statistical 
+        </p>
+    </div>
+ </div>
+ </section>
+
+<!-- Section -->
+
+<section class="bg-black mt-5 py-15 text-white text-center">
+<p class="header text-4xl">Our Achievements</p>
+<p class="mt-5"> We have successfully completed numerous projects, helping our clients achieve their business goals.</p>
+</section>
+
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
